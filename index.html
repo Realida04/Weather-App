@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="header">
+      <!-- <img src="cloud.png" alt="cloud" height="100px" width="100px"/> -->
+      <h1>Weather App</h1>
+      <input
+        type="text"
+        placeholder="Enter a city name"
+        class="input"
+        id="country-name"
+      />
+
+      <!-- <input type="text"
+placeholder="Enter a city name"
+class="input"/> -->
+
+      <button type="submit" class="btn" onclick="handleClick()">
+        Get Data
+      </button>
+    </div>
+
+    <div class="main">
+      <p id="error" style="color: red"></p>
+
+      <h2 id="data">Get Weather Information of your Country</h2>
+      <div class="info">
+        <div class="info-body">
+          <p> 💧 Humidity:</p>
+          <p id="humidity"></p>
+        </div>
+        <div class="info-body">
+          <p> 🌡️ Temperature:</p>
+          <p id="temperature"></p>
+        </div>
+        <div class="info-body">
+          <p>🌅 Sunrise:</p>
+          <p id="sunrise"></p>
+        </div>
+
+        <div class="info-body">
+          <p> 🌇 Sunset:</p>
+          <p id="sunset"></p>
+        </div>
+        <div class="info-body">
+          <p>💨 Wind Speed:</p>
+          <p id="wind"></p>
+        </div>
+      </div>
+
+      <!-- <img
+        src="https://bpb-us-e1.wpmucdn.com/sites.psu.edu/dist/2/59626/files/2016/10/rain-02-1ac722l.jpg"
+        alt="rainy"
+        height="150px"
+      /> -->
+    </div>
+
+    <div class="footer">
+      <p>&copy; Made by Realida || Bipana</p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
